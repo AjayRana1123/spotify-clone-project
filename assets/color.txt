@@ -1,0 +1,3 @@
+body backgrpound color:#000000
+box backgrpound color:#121212
+button color:#ffffff
